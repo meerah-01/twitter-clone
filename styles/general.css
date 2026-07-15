@@ -1,0 +1,21 @@
+body{
+  background-color: black;
+  font-family: Roboto, Arial;
+  color: white;
+}
+.main{
+  display: flex;
+  flex-direction: row;
+}
+.left-main{
+  width: 700px;
+  background-color: black;
+  margin-left: 185px;
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  border-right: 1.5px solid rgba(82, 82, 82, 0.5);
+}
+.right-main{
+  flex: 1;
+}

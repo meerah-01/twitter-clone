@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Twitter Clone</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/Twitter Clone/styles/general.css" />
+    <link rel="stylesheet" href="/Twitter Clone/styles/sidebar.css" />
+    <link rel="stylesheet" href="/Twitter Clone/styles/pages.css" />
+    <link rel="stylesheet" href="/Twitter Clone/styles/trends.css" />
+  </head>
+  <body>
+    <div>
+      <div class="sidebar">
+        <div class="sidebar-link">
+          <img src="icons/icon.png" class="logo" />
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/home.png" class="home-icon" />
+          <div class="home-count"></div>
+          <div class="tooltip">Home</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/search.png" class="search-icon" />
+          <div class="tooltip">Explore</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/notification.png" class="notification-icon" />
+          <div class="notify-count">1</div>
+          <div class="tooltip">Notifications</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/message.png" class="message-icon" />
+          <div class="tooltip">Messages</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/grok.png" />
+          <div class="tooltip">Grok</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/profile.png" class="profile-icon" />
+          <div class="tooltip">Profile</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/more.png" class="more-icon" />
+          <div class="tooltip">More</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/post.png" id="big" />
+          <div class="tooltip">Post</div>
+        </div>
+        <div class="sidebar-link">
+          <img src="icons/profile-pic.jpg" id="profile" />
+          <div class="tooltip">Accounts</div>
+        </div>
+      </div>
+      <div class="main">
+        <div class="left-main">
+          <div class="page">
+            <div class="heading">
+              <h1 class="for-you">For you</h1>
+              <div class="current"></div>
+              <h1 class="following">Following</h1>
+            </div>
+            <div class="posting">
+              <div class="image">
+                <img src="icons/profile-pic.jpg" class="profile" />
+              </div>
+              <div class="post-info">
+                <p class="brief">What's happening?</p>
+                <img src="icons/1.png" class="icons" />
+                <img src="icons/2.png" class="icons" />
+                <img src="icons/3.png" class="icons" />
+                <img src="icons/4.png" class="icons" />
+                <img src="icons/5.png" class="icons" />
+                <img src="icons/6.png" class="icons" />
+                <img src="icons/7.png" class="icons" />
+                <button class="post">Post</button>
+              </div>
+            </div>
+            <div class="others">
+              <p class="show">Show 20 posts</p>
+            </div>
+            <div class="posting">
+              <div class="image">
+                <img src="profile/profile-1.jpg" class="profile" />
+              </div>
+              <div class="tweet">
+                <h4 class="user">
+                  Damilola
+                  <span class="one"
+                    >@dami &sdot; 3h <img src="icons/8.png" class="more"
+                  /></span>
+                </h4>
+                <p class="text">
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                  Nihil, nostrum sit! Quis molestias enim dolore, cumque tempore
+                  ipsa eaque qui quasi, nobis voluptates iure error nihil
+                  debitis id amet. Assumenda.
+                </p>
+              </div>
+              <div class="interact">
+                <img src="icons/9.png" class="comment" />
+                <p class="numbers">34</p>
+                <img src="icons/10.png" class="comment" />
+                <p class="numbers">25</p>
+                <img src="icons/11.png" class="comment" />
+                <p class="numbers">120</p>
+                <img src="icons/12.png" class="comment" />
+                <p class="numbers">10K</p>
+                <img src="icons/13.png" class="comment right" />
+                <img src="icons/14.png" class="comment right2" />
+              </div>
+            </div>
+            <div class="posting">
+              <div class="image">
+                <img src="profile/profile-2.jpg" class="picture" />
+              </div>
+              <div class="tweet">
+                <h4 class="user">
+                  Damilola
+                  <span class="one"
+                    >@dami &sdot; 2h <img src="icons/8.png" class="more"
+                  /></span>
+                </h4>
+                <p class="text">
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                  Nihil, nostrum sit! Quis molestias enim dolore, cumque tempore
+                  ipsa eaque qui quasi, nobis voluptates iure error nihil
+                  debitis id amet. Assumenda.
+                </p>
+              </div>
+              <div class="interact">
+                <img src="icons/9.png" class="comment" />
+                <p class="numbers">34</p>
+                <img src="icons/10.png" class="comment" />
+                <p class="numbers">25</p>
+                <img src="icons/11.png" class="comment" />
+                <p class="numbers">120</p>
+                <img src="icons/12.png" class="comment" />
+                <p class="numbers">10K</p>
+                <img src="icons/13.png" class="comment right" />
+                <img src="icons/14.png" class="comment right2" />
+              </div>
+            </div>
+            <div class="posting">
+              <div class="image">
+                <img src="profile/profile-3.jpg" class="picture" />
+              </div>
+              <div class="tweet">
+                <h4 class="user">
+                  Damilola
+                  <span class="one"
+                    >@dami &sdot; 5h <img src="icons/8.png" class="more"
+                  /></span>
+                </h4>
+                <p class="text">
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                  Nihil, nostrum sit! Quis molestias enim dolore, cumque tempore
+                  ipsa eaque qui quasi, nobis voluptates iure error nihil
+                  debitis id amet. Assumenda.
+                </p>
+              </div>
+              <div class="interact">
+                <img src="icons/9.png" class="comment" />
+                <p class="numbers">34</p>
+                <img src="icons/10.png" class="comment" />
+                <p class="numbers">25</p>
+                <img src="icons/11.png" class="comment" />
+                <p class="numbers">120</p>
+                <img src="icons/12.png" class="comment" />
+                <p class="numbers">10K</p>
+                <img src="icons/13.png" class="comment right" />
+                <img src="icons/14.png" class="comment right2" />
+              </div>
+            </div>
+            <div class="posting">
+              <div class="image">
+                <img src="profile/profile-4.jpg" class="picture" />
+              </div>
+              <div class="tweet">
+                <h4 class="user">
+                  Damilola
+                  <span class="one"
+                    >@dami &sdot; 1h <img src="icons/8.png" class="more"
+                  /></span>
+                </h4>
+                <p class="text">
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                  Nihil, nostrum sit! Quis molestias enim dolore, cumque tempore
+                  ipsa eaque qui quasi, nobis voluptates iure error nihil
+                  debitis id amet. Assumenda.
+                </p>
+              </div>
+              <div class="interact">
+                <img src="icons/9.png" class="comment" />
+                <p class="numbers">34</p>
+                <img src="icons/10.png" class="comment" />
+                <p class="numbers">25</p>
+                <img src="icons/11.png" class="comment" />
+                <p class="numbers">120</p>
+                <img src="icons/12.png" class="comment" />
+                <p class="numbers">10K</p>
+                <img src="icons/13.png" class="comment right" />
+                <img src="icons/14.png" class="comment right2" />
+              </div>
+            </div>
+            <div class="posting">
+              <div class="image">
+                <img src="profile/profile-5.jpg" class="picture" />
+              </div>
+              <div class="tweet">
+                <h4 class="user">
+                  Damilola
+                  <span class="one"
+                    >@dami &sdot; 7h <img src="icons/8.png" class="more"
+                  /></span>
+                </h4>
+                <p class="text">
+                  Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+                  Nihil, nostrum sit! Quis molestias enim dolore, cumque tempore
+                  ipsa eaque qui quasi, nobis voluptates iure error nihil
+                  debitis id amet. Assumenda.
+                </p>
+              </div>
+              <div class="interact">
+                <img src="icons/9.png" class="comment" />
+                <p class="numbers">34</p>
+                <img src="icons/10.png" class="comment" />
+                <p class="numbers">25</p>
+                <img src="icons/11.png" class="comment" />
+                <p class="numbers">120</p>
+                <img src="icons/12.png" class="comment" />
+                <p class="numbers">10K</p>
+                <img src="icons/13.png" class="comment right" />
+                <img src="icons/14.png" class="comment right2" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="right-main">
+          <div class="search">
+            <i class="fa fa-search" aria-hidden="true" class="enter"></i>
+            <input type="text" class="input" placeholder="Search" />
+            <!-- <img src="icons/input.svg" class="enter" /> -->
+          </div>
+          <div class="offer">
+            <h3 class="first">Subscribe to Premium</h3>
+            <p class="second">
+              Subscribe to unlock new features and if eligible, receive a share
+              of revenue.
+            </p>
+            <button class="last">Subscribe</button>
+          </div>
+          <div class="trends">
+            <div class="head">
+              <h3 class="explore">Today's News</h3>
+            </div>
+            <div class="trend">
+              <h4 class="topic">Chealsea Defender Injured in Training</h4>
+              <img src="profile/profile-11.jpg" class="stack1" />
+              <img src="profile/profile-12.jpg" class="stack2" />
+              <img src="profile/profile-13.jpg" class="stack3" />
+              <p class="stats">3 hours ago &sdot; Sport &sdot; 25K posts</p>
+            </div>
+            <div class="trend">
+              <h4 class="topic">North Nigeria Electricity Blackout</h4>
+              <img src="profile/profile-11.jpg" class="stack1" />
+              <img src="profile/profile-12.jpg" class="stack2" />
+              <img src="profile/profile-13.jpg" class="stack3" />
+              <p class="stats">
+                4 hours ago &sdot; Electricity &sdot; 2K posts
+              </p>
+            </div>
+            <div class="trend">
+              <h4 class="topic">AI Taking Over The World</h4>
+              <img src="profile/profile-11.jpg" class="stack1" />
+              <img src="profile/profile-12.jpg" class="stack2" />
+              <img src="profile/profile-13.jpg" class="stack3" />
+              <p class="stats">
+                8 hours ago &sdot; Technology &sdot; 13K posts
+              </p>
+            </div>
+          </div>
+          <div class="select-followers">
+            <h3 class="explore">Who to follow</h3>
+            <div class="account">
+              <div>
+                <img src="profile/profile-1.jpg" class="followers-profile" />
+              </div>
+              <div class="follow-section">
+                <h5 class="followers-name">Funmilayo Iris</h5>
+                <p class="followers-username">@layo</p>
+              </div>
+              <div class="follow-button">
+                <button class="follow-btn">Follow</button>
+              </div>
+            </div>
+            <div class="account">
+              <div>
+                <img src="profile/profile-1.jpg" class="followers-profile" />
+              </div>
+              <div class="follow-section">
+                <h5 class="followers-name">Funmilayo Iris</h5>
+                <p class="followers-username">@layo</p>
+              </div>
+              <div class="follow-button">
+                <button class="follow-btn">Follow</button>
+              </div>
+            </div>
+            <div class="account">
+              <div>
+                <img src="profile/profile-1.jpg" class="followers-profile" />
+              </div>
+              <div class="follow-section">
+                <h5 class="followers-name">Funmilayo Iris</h5>
+                <p class="followers-username">@layo</p>
+              </div>
+              <div class="follow-button">
+                <button class="follow-btn">Follow</button>
+              </div>
+            </div>
+            <p class="other-accounts">Show more</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
